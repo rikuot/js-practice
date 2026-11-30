@@ -4,9 +4,9 @@ radios.forEach(function(radio){
     radio.addEventListener('change',function(){
         sizeWrappers.forEach(function(sizeWrapper){
             sizeWrapper.classList.add('hidden');
-            if(radio.checked === true){
-                const selectedWrapper = document.querySelector(`.${radio.value}`);
-                selectedWrapper.classList.remove('hidden');
+            if(radio.checked===true){
+                const el = document.querySelector(`.${radio.value}`);
+                el.classList.remove('hidden');
             }
         });
     });
