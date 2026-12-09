@@ -22,7 +22,8 @@ radios.forEach(function(radio){
         updateShape(radio);
     });
 });
-
+const checked = document.querySelector('input[name="shape"]:checked');
+updateShape(checked);
 
 
 
