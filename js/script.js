@@ -11,26 +11,15 @@ button.addEventListener('click',function(){
         error.remove();
     });
     if(size.value===""){
-        const sizeError = document.createElement('p');
-        sizeError.textContent = "サイズを入力せよ";
-        sizeError.style.color = 'red';
-        sizeError.style.padding = '16px';
-        sizeArea.append(sizeError);
-        sizeError.classList.add('oldError');
+        showError(sizeArea,"サイズを入力せよ");
         hasError=true;
     }else{
         params.set('size',size.value);
-        
     }
 
     const radio = document.querySelector('input[name="paper"]:checked');
     if(radio===null){
-        const paperError = document.createElement('p');
-        paperError.textContent = "用紙入力せよ"
-        paperError.style.color = 'red';
-        paperError.style.padding = '16px';
-        paperArea.append(paperError);
-        paperError.classList.add('oldError');
+        showError(paperArea,"用紙入力せよ");
         hasError=true;
     }else{
         params.set('paper',radio.value);
@@ -38,12 +27,7 @@ button.addEventListener('click',function(){
 
     const options = document.querySelectorAll('input[name="option"]:checked');
     if(options.length===0){
-        const optionError = document.createElement('p');
-        optionError.textContent="加工入力せよ"
-        optionError.style.color = 'red';
-        optionError.style.padding = '16px';
-        optionArea.append(optionError);
-        optionError.classList.add('oldError');
+        showError(optionArea,"加工入力せよ");
         hasError=true;
     }else{
         options.forEach(function(option){
@@ -56,3 +40,11 @@ button.addEventListener('click',function(){
     }
     window.location.href=`next.html?${params.toString()}`;
 });
+function showError(target,message){
+    const pTag = document.createElement('p');
+    pTag.textContent=message;
+    pTag.style.padding='16px';
+    pTag.style.color='red';
+    target.append(pTag);
+    pTag.classList.add('oldError');
+}
