@@ -1,37 +1,50 @@
-<h1>価格計算の練習</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>価格計算の練習</h1>
 
-<div class="paper-area">
-    <h2>用紙選択</h2>
-    <label>
-        <input type="radio" name="paper" value="art" checked>
-        アート紙
-    </label>
-    <label>
-        <input type="radio" name="paper" value="cast">
-        キャストコート
-    </label>
-</div>
+    <div class="paper-area">
+        <h2>用紙選択</h2>
+        <label>
+            <input type="radio" name="paper" value="art" checked>
+            アート紙
+        </label>
+        <label>
+            <input type="radio" name="paper" value="cast">
+            キャストコート
+        </label>
+    </div>
 
-<div class="size-area">
-    <h2>サイズ</h2>
-    <label>
-        縦：<input type="number" class="height" value="50">mm
-    </label>
-    <label>
-        横：<input type="number" class="width" value="50">mm
-    </label>
-</div>
+    <div class="size-area">
+        <h2>サイズ</h2>
+        <label>
+            縦：<input type="number" class="height" value="50">mm
+        </label>
+        <label>
+            横：<input type="number" class="width" value="50">mm
+        </label>
+    </div>
 
-<div class="quantity-area">
-    <h2>数量</h2>
-    <select class="quantity">
-        <option value="100">100枚</option>
-        <option value="200">200枚</option>
-        <option value="500">500枚</option>
-    </select>
-</div>
+    <div class="quantity-area">
+        <h2>数量</h2>
+        <select class="quantity">
+            <option value="100">100枚</option>
+            <option value="200">200枚</option>
+            <option value="500">500枚</option>
+        </select>
+    </div>
 
-<div class="price-area">
-    <h2>合計金額</h2>
-    <p><span class="price">0</span>円</p>
-</div>
+    <div class="price-area">
+        <h2>合計金額</h2>
+        <p><span class="price">0</span>円</p>
+    </div> 
+<script src="js/script.js"></script>
+</body>
+</html>

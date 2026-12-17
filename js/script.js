@@ -1,0 +1,11 @@
+const radio = document.querySelector('input[name="paper"]:checked');
+const height = document.querySelector('.height');
+const width = document.querySelector('.width');
+const quantity = document.querySelector('.quantity');
+const heightNum = Number(height);
+const widthNum = Number(width);
+const quantityNum = Number(quantity);
+console.log(typeof radio.value);
+console.log(typeof heightNum);
+console.log(typeof widthNum);
+console.log(typeof quantityNum);
